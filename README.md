@@ -31,7 +31,7 @@ minikube start --vm-driver=docker
 
 ## Rolling Update
 ### Для обновления на версию v2:
-1. Изменить код в app.py
+1. Изменить код в `app.py`
 2. Собрать новый образ:
 ```bash
 sudo docker build -t flask:v2 .
